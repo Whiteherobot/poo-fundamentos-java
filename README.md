@@ -58,3 +58,7 @@ Las pruebas están en `src/test/java` (JUnit 5) y corren en GitHub Actions con J
 ## Autor
 
 Michael Lata ([@Whiteherobot](https://github.com/Whiteherobot)). Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
